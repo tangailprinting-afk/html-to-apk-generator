@@ -3,9 +3,9 @@ import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
 
-  appId: "com.sfsfd.app",
+  appId: "com.rt.com",
 
-  appName: "com.sfsfd.app",
+  appName: "RT",
 
   webDir: "public",
 
