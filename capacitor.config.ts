@@ -3,9 +3,9 @@ import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
 
-  appId: "com.rt.com",
+  appId: "fatema.auto.app",
 
-  appName: "RT",
+  appName: "ফাতেমা অটো",
 
   webDir: "public",
 
